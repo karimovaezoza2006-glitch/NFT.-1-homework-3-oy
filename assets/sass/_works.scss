@@ -1,0 +1,94 @@
+@use "./global" as*;
+@use"./mixins" as*;
+.works{
+    text-align: center;
+    padding: 60px 0;
+
+    h4{
+        font-weight: 600;
+        font-size: 36px;
+        line-height: 1.1;
+        text-transform: capitalize;
+        color: #fff;
+        padding: 15px 0;
+        text-align: left;
+    }
+    p{
+        font-weight: 400;
+        font-size: 22px;
+        line-height: 1.6;
+        text-transform: capitalize;
+        color: #fff;
+        padding-bottom: 15px;
+        text-align: left;
+    }
+}
+.work_cards{
+    @include flex;
+    background: transparent;
+    h5{
+    font-weight: 600;
+    font-size: 22px;
+    line-height: 1.4;
+    text-transform: capitalize;
+    text-align: center;
+    color: #fff;
+     background: transparent;
+     padding: 15px 0;
+    }
+    p{
+    font-weight: 400;
+    font-size: 16px;
+    line-height: 1.4;
+    text-align: center;
+    color: #fff;
+    background: transparent;
+    }
+    
+}
+  .work_card{
+        border-radius: 20px;
+        padding: 10px 30px 30px;
+        width: 330px;
+        height: 500px;
+        background: #3b3b3b;
+        cursor: pointer;
+        transition: 0.3s ease;
+        &:hover{
+            transform: translateY(-10px);
+        }
+    }
+    @media screen and (max-width: 1200px){
+        .work_cards{
+            gap: 40px;
+        }
+        
+    }
+    @media screen and (max-width: 992px){
+        .work_cards{
+            flex-wrap: wrap;
+            justify-content: center;
+            gap: 30px;
+        }
+        .works{
+            h4, p{
+                text-align: center;
+            }
+        }
+    }
+    @media screen and (max-width: 768px){
+        .work_cards{
+            flex-direction: column;
+            align-items: center;
+            gap: 30px;
+        }
+        .work_card{
+            width: 90%;
+        }
+        
+    }
+    .container1{
+        max-width: 1600px;
+        margin: 0 auto;
+        width:100%;
+    }

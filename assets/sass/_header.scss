@@ -1,0 +1,124 @@
+@use "./global" as *;
+@use"./mixins" as *;
+$primary-color: #A259FF;
+$bg-dark: #2B2B2B;
+$text-white: #ffffff;
+$transition: 0.3s ease;
+
+// Header styles
+header {
+  background: $bg-dark;
+  padding: 30px 0;
+
+  nav.container {
+    @include flex;
+
+    .header_main {
+     @include flex;
+      width: 100%;
+
+      &_left {
+        display: flex;
+        align-items: center;
+        gap: 10px;
+
+        h2 {
+          color: $text-white;
+          font-size: 18px;
+          font-weight: 600;
+        }
+
+        svg {
+          width: 32px;
+          height: 32px;
+        }
+      }
+
+      &_right {
+        display: flex;
+        align-items: center;
+        gap: 25px;
+
+        .links {
+          display: flex;
+          align-items: center;
+          gap: 25px;
+          list-style: none;
+          
+
+          li {
+            a {
+              color: $text-white;
+              text-decoration: none;
+              font-size: 16px;
+              font-weight: 600;
+              transition: $transition;
+              display: block;
+
+              &:hover {
+                color: $primary-color;
+              }
+            }
+          }
+        }
+
+        .btn {
+          display: flex;
+          align-items: center;
+          gap: 8px;
+          background: $primary-color;
+          padding: 10px 20px;
+          border-radius: 12px;
+          cursor: pointer;
+          transition: $transition;
+
+          svg {
+            width: 18px;
+            height: 18px;
+            fill: $text-white;
+  background: transparent; // orqa fonni shaffof qiladi
+          }
+
+          button {
+            border: none;
+            background: transparent;
+            color: $text-white;
+            font-weight: 600;
+            font-size: 16px;
+            cursor: pointer;
+          }
+
+          &:hover {
+            background: darken($primary-color, 10%);
+          }
+        }
+      }
+    }
+  }
+}
+    // Responsive styles
+    @media screen and (max-width: 768px) {
+        nav.container {
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 15px;
+    
+        .header_main {
+            flex-direction: column;
+            align-items: flex-start;
+            gap: 15px;
+    
+            &_right {
+            flex-direction: column;
+            align-items: flex-start;
+            gap: 15px;
+    
+            .links {
+                flex-direction: column;
+                align-items: flex-start;
+                gap: 10px;
+            }
+            }
+        }
+        }
+    }

@@ -1,0 +1,131 @@
+@use"./mixins" as *;
+@use"./global" as *;
+// Variables
+$primary: #A259FF;
+$bg-dark: #2B2B2B;
+$text-white: #fff;
+$text-gray: #ccc;
+
+.hero {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  align-items: center;
+  padding: 60px 0;
+  gap: 40px;
+  color: $text-white;
+
+  &_left {
+    h1 {
+    font-weight: 600;
+    font-size: 67px;
+    line-height: 1.1;
+    text-transform: capitalize;
+    color: #fff;
+    padding: 15px 0;
+    }
+
+    p {
+    font-weight: 400;
+    font-size: 22px;
+    line-height: 1.6;
+    text-transform: capitalize;
+    color: #fff;
+    padding-bottom: 15px;
+    }
+
+    .btn {
+      display: inline-flex;
+      align-items: center;
+      gap: 10px;
+      background: $primary;
+      color: $text-white;
+      font-weight: 600;
+      font-size: 16px;
+      border: none;
+      border-radius: 20px;
+      padding: 25px 50px;
+      cursor: pointer;
+      transition: 0.3s ease;
+
+      svg {
+        width: 18px;
+        height: 18px;
+        background-color:transparent;
+      }
+
+      &:hover {
+        background: darken($primary, 10%);
+      }
+    }
+
+    .stats {
+      display: flex;
+      gap: 40px;
+      margin-top: 40px;
+
+      div {
+        h2 {
+          font-size: 22px;
+          font-weight: 700;
+        }
+        span {
+          font-size: 14px;
+          color: $text-gray;
+        }
+      }
+    }
+  }
+
+  &_right {
+    .nft_card {
+    //   background: #3b3b3b;
+      border-radius: 20px;
+      overflow: hidden;
+      
+
+      img {
+        width: 100%;
+        height: auto;
+      }
+
+      .card_content {
+        padding: 15px;
+        background-color:#3b3b3b;
+        
+
+        h3 {
+          font-size: 18px;
+          font-weight: 600;
+          margin-bottom: 5px;
+          color: #fff;
+          background: transparent;
+        }
+
+        p {
+          font-size: 14px;
+          color: #fff;
+        background: transparent;
+        }
+        
+      }
+    }
+  }
+}
+@media screen and (max-width: 992px) {
+  .hero {
+    
+    grid-template-columns: 1fr;
+    text-align: center;
+
+    &_left {
+      .stats {
+        justify-content: center;
+      }
+    }
+
+    &_right {
+      margin-top: 40px;
+    }
+  }
+    
+}

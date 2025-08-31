@@ -1,0 +1,135 @@
+$bg-dark: #1c1c24;
+$card-bg: #2a2a33;
+$border-color: #3b3b3b;
+$white: #fff;
+$gray: #aaa;
+$accent: #a259ff;
+
+.discover {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 40px 20px;
+
+  &__header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 40px;
+  }
+
+  &__titles {
+    h1 {
+    font-weight: 600;
+    font-size: 38px;
+    line-height: 1.2;
+    text-transform: capitalize;
+    color: #fff;
+    }
+
+    p {
+    font-weight: 400;
+    font-size: 22px;
+    line-height: 1.6;
+    text-transform: capitalize;
+    color: #fff;
+    }
+  }
+
+  &__button {
+    padding: 8px 20px;
+    border: 2px solid $accent;
+    border-radius: 30px;
+    color: $accent;
+    text-decoration: none;
+    font-weight: bold;
+    transition: all 0.3s;
+
+    &:hover {
+      background: $accent;
+      color: $white;
+    }
+  }
+
+  &__cards {
+    display: flex;
+    justify-content: space-between;
+  }
+
+  &__card {
+    background: transparent;
+    width: 350px;
+    border-radius: 16px;
+    transition: transform 0.3s ease;
+
+    &:hover {
+      transform: translateY(-10px);
+    }
+  }
+
+  &__card-inner {
+    background: $card-bg;
+    border: 1px solid $border-color;
+    border-radius: 16px;
+    overflow: hidden;
+    box-shadow: 0 2px 10px rgba(0, 0, 0, 0.1);
+  }
+
+  &__image {
+    width: 100%;
+    height: 240px;
+    object-fit: cover;
+    border-bottom: 1px solid $border-color;
+  }
+
+  &__info {
+    padding: 20px;
+
+    .discover__nft-title {
+    font-weight: 600;
+    font-size: 22px;
+    line-height: 1.4;
+    text-transform: capitalize;
+    color: #fff;
+    }
+
+    .discover__creator {
+      font-size: 14px;
+      color: $gray;
+      margin-bottom: 15px;
+    }
+
+    .discover__meta {
+      display: flex;
+      justify-content: space-between;
+      font-size: 13px;
+
+      div {
+        display: flex;
+        flex-direction: column;
+
+        span {
+        font-weight: 400;
+        font-size: 12px;
+        line-height: 1.1;
+        color: #858584;
+        }
+
+        strong {
+        font-weight: 400;
+        font-size: 16px;
+        line-height: 1.4;
+        text-align: right;
+        color: #fff;
+        }
+      }
+    }
+  }
+}
+@media screen and (max-width: 992px) {
+  .discover__cards {
+    flex-wrap: wrap;
+    gap: 30px;
+    justify-content: center;
+  }
+    
+}

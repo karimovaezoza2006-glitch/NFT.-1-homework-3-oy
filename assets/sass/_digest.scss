@@ -1,0 +1,115 @@
+$digest-bg: #2a2a33;
+$input-bg: #fff;
+$btn-color: #a259ff;
+$text-light: #eee;
+$text-muted: #bbb;
+
+.digest {
+  padding: 60px 20px;
+  display: flex;
+  justify-content: center;
+  background-color: #1c1c24;
+
+  &__container {
+    display: flex;
+    align-items: center;
+    gap: 40px;
+    border-radius: 20px;
+    padding: 40px;
+    max-width: 1200px;
+    width: 100%;
+    flex-wrap: wrap;
+    
+  }
+
+  &__image img {
+    width: 100%;
+    border-radius: 16px;
+    object-fit: cover;
+  }
+
+  &__content {
+    flex: 1;
+    min-width: 400px;
+
+    .digest__title {
+    font-weight: 600;
+    font-size: 38px;
+    line-height: 1.2;
+    text-transform: capitalize;
+    color: #fff;
+    }
+
+    .digest__text {
+    font-weight: 400;
+    font-size: 22px;
+    line-height: 1.6;
+    text-transform: capitalize;
+    color: #fff;
+    padding: 10px 0;
+    }
+.digest__form {
+  display: flex;
+  width: 100%;
+  max-width: 420px;
+
+  input {
+    flex: 1;
+    padding: 16px 0px 16px 20px;
+    border: none;
+    outline: none;
+    font-size: 14px;
+    border-top-left-radius: 30px;
+    border-bottom-left-radius: 30px;
+    border-top-right-radius: 0;
+    border-bottom-right-radius: 0;
+    background-color: #fff;
+   
+  }
+
+  button {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    background-color: #a259ff;
+    color: #fff;
+    padding: 12px 20px;
+    border: none;
+    font-size: 14px;
+    cursor: pointer;
+    border-top-right-radius: 30px;
+    border-bottom-right-radius: 30px;
+    border-top-left-radius: 0;
+    border-bottom-left-radius: 0;
+    transition: background-color 0.3s;
+
+    &:hover {
+      background-color: lighten(#a259ff, 5%);
+    }
+
+    .digest__icon {
+      svg{
+        background-color:transparent;
+      }
+    }
+  }
+}
+ 
+      }
+    }
+@media screen and (max-width: 768px) {
+  .digest__container {
+    flex-direction: column;
+    text-align: center;
+  }
+
+  .digest__image, .digest__content {
+    width: 100%;
+    max-width: none;
+  }
+
+  .digest__form {
+    justify-content: center;
+  }
+    
+}
